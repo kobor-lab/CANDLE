@@ -39,7 +39,7 @@ Robust linear regression models were used to test associations between gEAA and 
 library(MASS)
 CORD_meta_all_clock$CV1_HOSP_ER <- factor(CORD_meta_all_clock$CV1_HOSP_ER)
 rlm_model <- rlm(residuals_Bohlin ~ CV1_HOSP_ER + GestAge.y + Predicted_Sex +
-  PC1 + PC2 + CellType_PC1 + CellType_PC2 + CellType_PC3 + medicaid +
+  Ancestry PC1 + Ancestry PC2 + CellType_PC1 + CellType_PC2 + CellType_PC3 + medicaid +
   Sentrix_Position + Plate, data = CORD_meta_all_clock, psi = psi.huber)
 
 ft <- f.robftest(rlm_model, var = names(coef(rlm_model))[2])
@@ -49,7 +49,7 @@ ft$p.value
 
 # Effect size: original ordinary linear model specification
 lm_model <- lm(residuals_Bohlin ~ GestAge.y + Predicted_Sex + CellType_PC1 +
-  CellType_PC2 + CellType_PC3 + CellType_PC4 + medicaid + PC1 + CV1_HOSP_ER,
+  CellType_PC2 + CellType_PC3 + medicaid + Ancestry PC1 + Ancestry PC2 + Sentrix_Position + Plate + CV1_HOSP_ER,
   data = CORD_meta_all_clock)
 effectsize::cohens_f(lm_model)
 ```
