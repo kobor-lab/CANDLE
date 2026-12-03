@@ -11,7 +11,7 @@ This repository contains methods and R code for DNA methylation preprocessing, e
 DNA methylation quality control, normalization, probe filtering, and batch correction.
 
 - [Preprocessing documentation](Preprocessing/)
-- [View HTML preprocessing report](https://chainikonwar.github.io/CANDLE/Preprocessing/CANDLE_Preprocessing.html)
+- [View HTML preprocessing report](https://kobor-lab.github.io/CANDLE/Preprocessing/CANDLE_Preprocessing.html)
 
 ## 2. Association Analyses
 
